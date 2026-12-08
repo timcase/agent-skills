@@ -83,7 +83,7 @@ Work through these in order. Steps marked **(user)** wait for the user.
     Root Directory `<shortcode>`, Git `timcase/lysn`, domain
     `<subdomain>`.
 11. **DNS.** Create a Cloudflare A record `<subdomain>` pointing to
-    `76.76.21.21`, `proxied: false`, `ttl: 1` (cloudflare skill).
+    `76.76.21.21`, `proxied: false`, `ttl: 1` (cf-cli skill).
 12. **Deploy.** **(user)** Confirm, then push `main`. Check that the
     domain serves the station.
 13. **Lighthouse.** Run mobile Lighthouse on the new domain and compare

@@ -18,7 +18,7 @@ FORCE="0"
 
 SKILLS=(
   "1password" "aws-cli" "azuracast" "beets" "cinc-client"
-  "cloudflare" "discogs" "doctl" "gh-cli" "hcloud"
+  "discogs" "doctl" "gh-cli" "hcloud"
   "knife" "musicbrainz" "new-station" "newrelic" "postmark"
   "proton-pass" "s3cmd" "sentry" "skill-creator" "spotify"
   "wingtask"

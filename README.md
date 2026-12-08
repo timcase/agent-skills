@@ -16,7 +16,6 @@ Each skill includes:
 | [`azuracast`](azuracast/SKILL.md) | Manage an AzuraCast web radio station via its REST API. |
 | [`beets`](beets/SKILL.md) | Manage music libraries with the `beets` CLI: import, fix tags, query, organize, album art, ReplayGain. |
 | [`cinc-client`](cinc-client/SKILL.md) | Manage infrastructure using `cinc-client` (FOSS Chef Infra Client). |
-| [`cloudflare`](cloudflare/SKILL.md) | Manage Cloudflare DNS records and R2 object storage via API. |
 | [`discogs`](discogs/SKILL.md) | Search music and identify pressings. |
 | [`doctl`](doctl/SKILL.md) | DigitalOcean CLI (`doctl`): Droplets, registries, Spaces, firewalls, load balancers, VPCs, domains. |
 | [`gh-cli`](gh-cli/SKILL.md) | GitHub CLI (`gh`): repos, issues, pull requests, Actions, projects, releases, gists, and more. |
