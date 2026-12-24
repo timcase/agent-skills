@@ -21,6 +21,7 @@ SKILLS=(
   "discogs" "doctl" "gh-cli" "hcloud"
   "knife" "musicbrainz" "new-station" "newrelic" "postmark"
   "proton-pass" "s3cmd" "sentry" "skill-creator" "spotify"
+  "squash"
   "wingtask"
 )
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
